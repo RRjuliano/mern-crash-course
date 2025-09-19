@@ -1,8 +1,11 @@
 # Mern Crash Course (aula prática)
 
 M -> MongoDB
+
 E -> Express
+
 R -> React
+
 N -> NodeJS
 
 ## Aprendizados
